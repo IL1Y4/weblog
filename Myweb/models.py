@@ -6,7 +6,7 @@ class Profile(models.Model):
     full_name = models.CharField(max_length=100, verbose_name='نام و نام خانوادگی')
     job_title = models.CharField(max_length=50, verbose_name='عنوان شعل')
     intro_text = models.TextField(verbose_name='متن کوتاه معرفی در هدر')
-    about_text = models.Textfield(verbose_name='درباره ی من')
+    about_text = models.TextField(verbose_name='درباره ی من')
     birth_date = models.CharField(max_length=50, verbose_name='تاریخ تولد ', default='1389/12/22')
     phone = models.CharField(max_length=30, verbose_name='شماره تماس')
     email = models.EmailField(verbose_name='ادرس ایمیل')
@@ -40,7 +40,7 @@ class Meta:
     ordering = ['order', '-percentage']
 
     def __str__(self):
-        return f"{self.title} ({self.percentage}%)
+        return f"{self.title} ({self.percentage}%)"
 
 
 class Experience(models.Model):
