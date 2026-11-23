@@ -1,14 +1,12 @@
 {% load static %}
-
 <!doctype html>
-
-<html lang="fa" >
+<html lang="fa">
     <head>
         <!-- Required meta tags -->
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         <link rel="icon" href="{% static 'img/favicon.png' %}" type="image/png">
-		<title>قالب رایگان MeetMe :: فارسی و راست چین شده توسط وب روبیک</title>
+        <title>قالب رایگان MeetMe :: فارسی و راست چین شده توسط وب روبیک</title>
         <!-- Bootstrap CSS -->
         <link rel="stylesheet" href="{% static 'css/bootstrap-rtl.min.css' %}">
         <link rel="stylesheet" href="{% static 'vendors/linericon/style.css' %}">
@@ -18,6 +16,7 @@
         <link rel="stylesheet" href="{% static 'vendors/nice-select/css/nice-select.css' %}">
         <link rel="stylesheet" href="{% static 'vendors/animate-css/animate.css' %}">
         <link rel="stylesheet" href="{% static 'vendors/popup/magnific-popup.css' %}">
+        <link rel="stylesheet" href="{% static 'vendors/flaticon/flaticon.css' %}">
         <!-- main css -->
         <link rel="stylesheet" href="{% static 'css/style.css' %}">
         <link rel="stylesheet" href="{% static 'css/responsive.css' %}">
@@ -58,15 +57,32 @@
         <!--================Header Menu Area =================-->
         
         <!--================Home Banner Area =================-->
-        <section class="banner_area">
-            <div class="box_1620">
-				<div class="banner_inner d-flex align-items-center">
-					<div class="container">
-						<div class="banner_content text-center">
-							<h2>درباره ما</h2>
-							<div class="page_link">
-								<a href="{% url 'home' %}">خانه</a>
-								<a href="{% url 'about' %}">درباره ما</a>
+        <section class="home_banner_area">
+           	<div class="container box_1620">
+           		<div class="banner_inner d-flex align-items-center">
+					<div class="banner_content">
+						<div class="media" >
+							<div class="d-flex" style="padding-right: 0px!important;" >
+								<img class="img-fluid" style="width: 100%; max-width: 450px; height: 480px; object-fit: cover; border-radius: 12px;" src="{% static 'img/personal.png' %}" alt="">
+							</div>
+							<div class="media-body" >
+								<div class="personal_text txt_al_ps" >
+									<h6>سلام دوستان </h6>
+									<h3> ایلیا باقری</h3>
+									<h4>کیمیاگر کدهای پایتون و شکارچی ارورهای نصفه‌شب </h4>
+									<p>اینجا هستم تا به شما یاد بدهم چطور با پایتون و جنگو وب‌سایت‌ بسازید </p>
+									<ul class="list basic_info" style="text-align: right;" >
+										<li><a href="#"><i class="lnr lnr-calendar-full"></i><span class="spn_i">اسفند 1389</span></a></li>
+										<li><a href="#"><i class="lnr lnr-phone-handset"></i><span class="spn_ic"> 09907208640</span></a></li>
+										<li><a href="#"><i class="lnr lnr-envelope"></i> <span class="spn_ic">bagheriyahya666@gmail.com</span></a></li>
+										<li><a href="#"><i class="lnr lnr-home"></i><span class="spn_ic">گرگان</span></a></li>
+									</ul>
+									<ul class="list personal_social">
+										<li><a href="#"><i class="fa fa-facebook"></i></a></li>
+										<li><a href="#"><i class="fa fa-twitter"></i></a></li>
+										<li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+									</ul>
+								</div>
 							</div>
 						</div>
 					</div>
@@ -74,77 +90,43 @@
             </div>
         </section>
         <!--================End Home Banner Area =================-->
-
-
-        <!--================Home Banner Area =================-->
-        <section class="profile_area">
-           	<div class="container">
-           		<div class="profile_inner p_120">
-					<div class="row">
-						<div class="col-lg-5">
-							<img class="img-fluid" src="{% static 'img/personal-2.jpg' %}" alt="">
-						</div>
-						<div class="col-lg-7">
-							<div class="personal_text">
-								<h6>سلام دوستان </h6>
-								<h3>علیرضا مهدوی </h3>
-								<h4>طراح صفحات وب روبیک هستم </h4>
-								<p>اینجا هستم که به شما نحوه طراحی وب با زبان های برنامه نویسی محبوب و جدید که طراحان وب با آن ها کار میکنند را یاد دهم </p>
-								<ul class="list basic_info" style="text-align: right;" >
-									<li> <a href="#"><i class="lnr lnr-calendar-full"  ></i><span class="spn_ic">۴ بهمن ۱۳۹۸</span></a></li>
-									<li><a href="#"><i class="lnr lnr-phone-handset"></i><span class="spn_ic"> ۰۷۱۳۲۳۰۹۵۳۴</span></a></li>
-									<li><a href="#"><i class="lnr lnr-envelope"></i> <span class="spn_ic">info@webrubik.com</span></a></li>
-									<li><a href="#"><i class="lnr lnr-home"></i><span class="spn_ic">شیراز بلوار جمهوری </span></a></li>
-								</ul>
-								<ul class="list personal_social">
-									<li><a href="#"><i class="fa fa-facebook"></i></a></li>
-									<li><a href="#"><i class="fa fa-twitter"></i></a></li>
-									<li><a href="#"><i class="fa fa-linkedin"></i></a></li>
-								</ul>
-							</div>
-						</div>
-					</div>
-           		</div>
-            </div>
-        </section>
-        <!--================End Home Banner Area =================-->
-
-		<!--================Welcome Area =================-->
-		<section class="welcome_area p_120"  >
-			<div class="container">
-				<div class="row welcome_inner">
-					<div class="col-lg-6">
-						<div class="welcome_text" >
-							<h4>درباره من</h4>
-							<p>یک شخصیت کم حرف دارم و به برنامه نویسی علاقه خیلی شدید دارم و لذت بخش ترین کار برای من طراحی صفحات وب و ترجمه صفحات وب هست و هر روز در حال یادگیری بیشتر در زمینه برنامه نویسی هستم</p>
-							<div class="row">
-								<div class="col-md-4">
-									<div class="wel_item">
-										<i class="lnr lnr-database"></i>
-										<h4>۲۵۰۰۰۰ ت</h4>
-										<p>بودجه مالی</p>
-									</div>
-								</div>
-								<div class="col-md-4">
-									<div class="wel_item">
-										<i class="lnr lnr-book"></i>
-										<h4>۱۳۴۵</h4>
-										<p>تعداد پروژه ها</p>
-									</div>
-								</div>
-								<div class="col-md-4">
-									<div class="wel_item">
-										<i class="lnr lnr-users"></i>
-										<h4>۲۴۳۵</h4>
-										<p>تعداد منتخبین</p>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-					<div class="col-lg-6">
-						<div class="tools_expert">
-							<div class="skill_main">
+        
+        <!--================Welcome Area =================-->
+        <section class="welcome_area p_120"  >
+        	<div class="container">
+        		<div class="row welcome_inner">
+        			<div class="col-lg-6">
+        				<div class="welcome_text" >
+        					<h4>داستان من و جنگو</h4>
+        					<p>ماجرای من از جایی شروع شد که تصمیم گرفتم به جای بازی کردن با کامپیوتر، بهش دستور بدم چیکار کنه! الان روزهام رو با پایتون، جنگو و طراحی وب می‌گذرونم و از اینکه می‌بینم چند خط کد تبدیل به یک سایت واقعی می‌شن، کلی ذوق می‌کنم. همیشه در حال یادگیری‌ام و باور دارم هیچ باگی نیست که با یک فنجون چای و کمی سرچ حل نشه!</p>
+        					<div class="row">
+        						<div class="col-md-4">
+        							<div class="wel_item">
+        								<i class="lnr lnr-database"></i>
+        								<h4>25,000,000,000,000</h4>
+        								<p>بودجه خیالم</p>
+        							</div>
+        						</div>
+        						<div class="col-md-4">
+        							<div class="wel_item">
+        								<i class="lnr lnr-book"></i>
+        								<h4>1389</h4>
+        								<p>تعداد شب بیداری ها</p>
+        							</div>
+        						</div>
+        						<div class="col-md-4">
+        							<div class="wel_item">
+        								<i class="lnr lnr-users"></i>
+        								<h4>۲۴۳۵</h4>
+        								<p>تعداد مخاطب ها</p>
+        							</div>
+        						</div>
+        					</div>
+        				</div>
+        			</div>
+        			<div class="col-lg-6">
+        				<div class="tools_expert">
+        					<div class="skill_main">
 								<div class="skill_item">
 									<h4>افتر افکتز <span class="counter">85</span>%</h4>
 									<div class="progress_br">
@@ -186,26 +168,258 @@
 									</div>
 								</div>
 							</div>
+        				</div>
+        			</div>
+        		</div>
+        	</div>
+        </section>
+        <!--================End Welcome Area =================-->
+        
+        <!--================My Tabs Area =================-->
+        <section class="mytabs_area p_120">
+        	<div class="container">
+        		<div class="tabs_inner">
+					<ul class="nav nav-tabs" id="myTab" role="tablist">
+						<li class="nav-item">
+							<a class="nav-link active" id="home-tab" data-toggle="tab" href="#home" role="tab" aria-controls="home" aria-selected="true">تجربه های من</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" id="profile-tab" data-toggle="tab" href="#profile" role="tab" aria-controls="profile" aria-selected="false">تحصیلات من</a>
+						</li>
+					</ul>
+					<div class="tab-content" id="myTabContent">
+						<div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">
+							<ul class="list" >
+								<li>
+									<span></span>
+									<div class="media">
+										<div class="d-flex tabs-s">
+											<p> الان و همیشه</p>
+										</div>
+										<div class="media-body">										
+											<h4>پادشاهی در سرزمین جنگو</h4>
+											<p>ساختن وب سایت هایی که واقعا کار میکنن<br />استان گلستان , گرگان</p>
+										</div>
+									</div>
+								</li>
+								<li>
+									<span></span>
+									<div class="media">
+										<div class="d-flex tabs-s"> 
+											<p>چند ماه پیش</p>
+										</div>
+										<div class="media-body">
+											<h4>آشنایی با پایتون و بک‌اند</h4>
+											<p>یک فاصله جابه‌جا کل کد را می‌خوابان<br />استان گلستان , گرگان</p>
+										</div>
+									</div>
+								</li>
+								<li>
+								<span></span>
+									<div class="media">
+										<div class="d-flex tabs-s">
+											<p>نقطه شروع</p>
+										</div>
+										<div class="media-body">
+											<h4>نوشتن اولین Hello World</h4>
+											<p>حظه‌ای که فکر کردم هکر شده‌ام<br />استان گلستان , گرگان</p>
+										</div>
+									</div>
+								</li>
+							</ul>
+						</div>
+						<div class="tab-pane fade" id="profile" role="tabpanel" aria-labelledby="profile-tab">
+							<ul class="list" >
+								<li>
+									<span></span>
+									<div class="media">
+										<div class="d-flex tabs-s">
+											<p>همیشه و همه‌جا</p>
+										</div>
+										<div class="media-body">
+											<h4>دانشگاه گوگل و StackOverflow</h4>
+											<p>دکترای تخصصی جستجوی ارورها<br />استان گلستان , گرگان</p>
+										</div>
+									</div>
+								</li>
+								<li>
+									<span></span>
+									<div class="media">
+										<div class="d-flex tabs-s">
+											<p>ساعات پایانی شب</p>
+										</div>
+										<div class="media-body">
+											<h4>آکادمی شب‌ بیداری و چای</h4>
+											<p>گرایش پیدا کردن یک فاصله جاافتاده در پایتون<br />استان گلستان , گرگان</p>
+										</div>
+									</div>
+								</li>
+								<li>
+								<span></span>
+									<div class="media">
+										<div class="d-flex tabs-s">
+											<p>از روز اول</p>
+										</div>
+										<div class="media-body">
+											<h4>مدرسه تجربه‌های سخت</h4>
+											<p>لیسانس خراب کردن کدها و درست کردن دوباره<br />استان گلستان , گرگان</p>
+										</div>
+									</div>
+								</li>
+							</ul>
 						</div>
 					</div>
-				</div>
-			</div>
-		</section>
-		<!--================End Welcome Area =================-->
-
-		<!--================Testimonials Area =================-->
-		<section class="testimonials_area p_120">
-			<div class="container">
-				<div class="main_title">
-					<h2>رضایت کاربران</h2>
-					<p>شما میتوانید در این قسمت ایده ها و نظرات کسانی را که با سایت ما آشنا شده اند را بخوانید و شما نیز نظرات خود را درباره ی موفقیت های خود بگذارید</p>
-				</div>
-				<div class="testi_inner">
+        		</div>
+        	</div>
+        </section>
+        <!--================End My Tabs Area =================-->
+        
+        <!--================Feature Area =================-->
+        <section class="feature_area p_120">
+        	<div class="container">
+        		<div class="main_title">
+        			<h2>چه کارهایی از دستم برمی‌آید؟ (یا: ابرقدرت‌های برنامه‌نویسی من)</h2>
+        			<p>اینجا جایی است که ایده‌های خام شما با چاشنی کدهای پایتون و کمی جادوی جنگو، تبدیل به یک وب‌سایت واقعی، سریع و بدون اعصاب‌خردی می‌شوند!</p>
+        		</div>
+        		<div class="feature_inner row">
+        			<div class="col-lg-4 col-md-6">
+        				<div class="feature_item">
+        					<i class="flaticon-city"></i>
+        					<h4>معماری بک‌اند با جنگو</h4>
+        					<p>ساختن مغز متفکر سایت شما با پایتون؛ طوری که دیتابیس‌ها مثل ساعت کار کنند و هیچ داده‌ای وسط راه گم نشود!</p>
+        				</div>
+        			</div>
+        			<div class="col-lg-4 col-md-6">
+        				<div class="feature_item">
+        					<i class="flaticon-skyline"></i>
+        					<h4>طراحی ظاهر واکنش‌گرا</h4>
+        					<p>تبدیل کدهای خشک به صفحات چشم‌نواز که هم در مانیتور بزرگ عالی دیده می‌شوند و هم در صفحه کوچک موبایل!</p>
+        				</div>
+        			</div>
+        			<div class="col-lg-4 col-md-6">
+        				<div class="feature_item">
+        					<i class="flaticon-sketch"></i>
+        					<h4>شکارچی باگ و بهینه‌ساز</h4>
+        					<p>پیدا کردن ارورهایی که خودشان را قایم کرده‌اند و افزایش سرعت سایت، قبل از اینکه کاربران حوصله‌شان سر برود.</p>
+        				</div>
+        			</div>
+        		</div>
+        	</div>
+        </section>
+        <!--================End Feature Area =================-->
+        
+        <!--================Home Gallery Area =================-->
+        <section class="home_gallery_area p_120">
+        	<div class="container">
+        		<div class="main_title">
+        			<h2>شاهکارهای خلق‌شده در تاریکی شب</h2>
+        			<p>این‌ها پروژه‌هایی هستند که بعد از کلی چای خوردن، سرچ کردن و جنگیدن با باگ‌ها، بالاخره زنده از محیط لوکال بیرون آمدند و روی وب قرار گرفتند!</p>
+        		</div>
+        		<div class="isotope_fillter">
+        			<ul class="gallery_filter list">
+						<li class="active" data-filter="*"><a href="#">از دم</a></li>
+						<li data-filter=".brand"><a href="#">سایت‌های جنگویی</a></li>
+						<li data-filter=".manipul"><a href="#">اسکریپت‌های پایتون</a></li>
+						<li data-filter=".creative"><a href="#">طراحی فرانت‌اند</a></li>
+						<li data-filter=".design"><a href="#">پروژه‌های آزمایشی</a></li>
+					</ul>
+        		</div>
+        	</div>
+        	<div class="container">
+        		<div class="gallery_f_inner row imageGallery1">
+        			<div class="col-lg-4 col-md-4 col-sm-6 brand manipul design print">
+        				<div class="h_gallery_item">
+        					<div class="g_img_item">
+        						<img class="img-fluid" src="{% static 'img/gallery/project-1.jpg' %}" alt="">
+        						<a class="light" href="{% static 'img/gallery/project-1.jpg' %}"><img src="{% static 'img/gallery/icon.png' %}" alt=""></a>
+        					</div>
+        					<div class="g_item_text">
+        						<h4>همین سایتی که توش هستید!</h4>
+        						<p>ساخته‌شده با جنگو و کلی وسواس روی فاصله‌ها</p>
+        					</div>
+        				</div>
+        			</div>
+        			<div class="col-lg-4 col-md-4 col-sm-6 brand manipul creative">
+        				<div class="h_gallery_item">
+        					<div class="g_img_item">
+        						<img class="img-fluid" src="{% static 'img/gallery/project-2.jpg' %}" alt="">
+        						<a class="light" href="{% static 'img/gallery/project-2.jpg' %}"><img src="{% static 'img/gallery/icon.png' %}" alt=""></a>
+        					</div>
+        					<div class="g_item_text">
+        						<h4>ربات ضد تنبلی</h4>
+        						<p>اسکریپت پایتون برای انجام خودکار کارهای تکراری</p>
+        					</div>
+        				</div>
+        			</div>
+        			<div class="col-lg-4 col-md-4 col-sm-6 manipul creative design print">
+        				<div class="h_gallery_item">
+        					<div class="g_img_item">
+        						<img class="img-fluid" src="{% static 'img/gallery/project-3.jpg' %}" alt="">
+        						<a class="light" href="{% static 'img/gallery/project-3.jpg' %}"><img src="{% static 'img/gallery/icon.png' %}" alt=""></a>
+        					</div>
+        					<div class="g_item_text">
+        						<h4>فروشگاه اینترنتیِ فرضی</h4>
+        						<p>همه‌چیز دارد، فقط هنوز جنس‌هایش واقعی نیست!</p>
+        					</div>
+        				</div>
+        			</div>
+        			<div class="col-lg-4 col-md-4 col-sm-6 brand creative print">
+        				<div class="h_gallery_item">
+        					<div class="g_img_item">
+        						<img class="img-fluid" src="{% static 'img/gallery/project-4.jpg' %}" alt="">
+        						<a class="light" href="{% static 'img/gallery/project-4.jpg' %}"><img src="{% static 'img/gallery/icon.png' %}" alt=""></a>
+        					</div>
+        					<div class="g_item_text">
+        						<h4>ماشین‌حسابِ بدون باگ</h4>
+        						<p>۲ + ۲ را واقعاً ۴ حساب می‌کند (تضمین‌شده!)</p>
+        					</div>
+        				</div>
+        			</div>
+        			<div class="col-lg-4 col-md-4 col-sm-6 brand manipul design">
+        				<div class="h_gallery_item">
+        					<div class="g_img_item">
+        						<img class="img-fluid" src="{% static 'img/gallery/project-5.jpg' %}" alt="">
+        						<a class="light" href="{% static 'img/gallery/project-5.jpg' %}"><img src="{% static 'img/gallery/icon.png' %}" alt=""></a>
+        					</div>
+        					<div class="g_item_text">
+        						<h4>سیستم مدیریت کارهای عقب‌افتاده</h4>
+        						<p>اپلیکیشن To-Do که خودش یادآوری می‌کند چقدر کار داری</p>
+        					</div>
+        				</div>
+        			</div>
+        			<div class="col-lg-4 col-md-4 col-sm-6 brand creative">
+        				<div class="h_gallery_item">
+        					<div class="g_img_item">
+        						<img class="img-fluid" src="{% static 'img/gallery/project-6.jpg' %}" alt="">
+        						<a class="light" href="{% static 'img/gallery/project-6.jpg' %}"><img src="{% static 'img/gallery/icon.png' %}" alt=""></a>
+        					</div>
+        					<div class="g_item_text">
+        						<h4>پروژه محرمانه در دست ساخت</h4>
+        						<p>فعلاً فقط روی سیستم من بدون ارور اجرا می‌شود!</p>
+        					</div>
+        				</div>
+        			</div>
+        		</div>
+        		<div class="more_btn">
+        			<a class="main_btn" href="#">بقیه‌ی خرابکاری‌ها (و شاهکارها!)</a>
+        		</div>
+        	</div>
+        </section>
+        <!--================End Home Gallery Area =================-->
+        
+        <!--================Testimonials Area =================-->
+        <section class="testimonials_area p_120">
+        	<div class="container">
+        		<div class="main_title">
+        			<h2>اعترافاتِ کدها و کاربران</h2>
+        			<p>نظر کسانی که با من و کدهایم سر و کله زده‌اند؛ از کامپیوتر شخصی‌ام گرفته تا دوستان و همکارانی که به من اعتماد کردند!</p>
+        		</div>
+        		<div class="testi_inner">
 					<div class="testi_slider owl-carousel">
 						<div class="item">
 							<div class="testi_item" dir="rtl">
-								<p>با وجود شما من تونستم بر روی محتوا گذاشتن روی وبسایتم به خوبی متمرکز بشم و خیالم از مسائل فنی راحت شده. خیلی خوشحالم که بخش فنی سایتم رو به دست فردی با تجربه و قابل اعتماد سپردم.</p>
-								<h4>امیر زارعیان</h4>
+								<p>بالاخره یک نفر پیدا شد که به جای فحش دادن به ارورهای من، با حوصله فاصله‌های پایتون را درست کرد و از من کار کشید! واقعاً از هم‌نشینی با او راضی‌ام.</p>
+								<h4>مفسر پایتون</h4>
 								<a href="#"><i class="fa fa-star"></i></a>
 								<a href="#"><i class="fa fa-star"></i></a>
 								<a href="#"><i class="fa fa-star"></i></a>
@@ -215,8 +429,8 @@
 						</div>
 						<div class="item">
 							<div class="testi_item" dir="rtl">
-								<p>این سایت و خدماتش واقعا عالی هستن و حس خیلی خوبیه وقتی ببینی هرمشکلی که سایتت داشته باشه مهم نیست چون شخصی هست که میتونه براحتی بهتون راه حل بده.</p>
-								<h4>علیرضا حسینی</h4>
+								<p>سایت قبلی‌ام مثل لاک‌پشت حرکت می‌کرد و مدام ارور می‌داد. ایلیا با جنگو چنان جانی به آن داد که الان حتی خودم هم از سرعتش تعجب می‌کنم!</p>
+								<h4>یک صاحب کسب‌وکارِ نجات‌یافته</h4>
 								<a href="#"><i class="fa fa-star"></i></a>
 								<a href="#"><i class="fa fa-star"></i></a>
 								<a href="#"><i class="fa fa-star"></i></a>
@@ -226,8 +440,8 @@
 						</div>
 						<div class="item">
 							<div class="testi_item" dir="rtl">
-								<p>از این بابت خیلی خوشحالم که میتونم برای هر مشکلی که داشتم بلافاصله از شما کمک بگیرم و شما بلافاصله در هر ساعت از شبانه روز که باشه آنلاین پاسخگو هستید.</p>
-								<h4>مصطفی سلیمی </h4>
+								<p>فقط کاش شب‌ها ساعت ۲ نصفه‌شب دست از سرم بردارد و برود بخوابد! ولی انصافاً کدهایی که می‌زند تمیز و بدون باگ است.</p>
+								<h4>لپ‌ تاپِ خسته‌ی ایلیا</h4>
 								<a href="#"><i class="fa fa-star"></i></a>
 								<a href="#"><i class="fa fa-star"></i></a>
 								<a href="#"><i class="fa fa-star"></i></a>
@@ -236,21 +450,21 @@
 							</div>
 						</div>
 					</div>
-				</div>
-			</div>
-		</section>
-		<!--================End Testimonials Area =================-->
+        		</div>
+        	</div>
+        </section>
+        <!--================End Testimonials Area =================-->
         
         <!--================Footer Area =================-->
-		<footer class="footer_area p_120">
+        <footer class="footer_area p_120">
         	<div class="container">
         		<div class="row footer_inner">
         			<div class="col-lg-5 col-sm-6">
         				<aside class="f_widget ab_widget">
         					<div class="f_title">
-        						<h3>درباره ما</h3>
+        						<h3>یک کلام ختم کلام</h3>
         					</div>
-        					<p>آیا میخواهید موفق تر باشید؟ یاد بگیرید که یادگرفتن را دوست داشته باشید و رشد کنید ما برایتان پیشنهاد هایی ارایه میدهیم که توانایی های خود را بیشتر کنید.</p>
+        					<p>اینجا جایی است که کدها جان می‌گیرند و ارورها به زانو درمی‌آیند! ساخته‌شده با کلی عشق، پایتون، جنگو و مصرف بی‌رویه چای.</p>
         					<p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
 Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="fa fa-heart-o" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
 <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
@@ -260,9 +474,9 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
         			<div class="col-lg-5 col-sm-6">
         				<aside class="f_widget news_widget">
         					<div class="f_title">
-        						<h3>خبرنامه</h3>
+        						<h3>رادارِ کدها و مطالب جدید</h3>
         					</div>
-        					<p>با آخرین فعالیت های ما بروز باشید</p>
+        					<p>یمیلت را بنویس تا هر وقت پست جدیدی منتشر کردم یا پروژه تازه‌ای ساختم خبرت کنم؛ قول شرف می‌دهم اسپم نفرستم</p>
         					<div id="mc_embed_signup">
                                 <form target="_blank" action="https://spondonit.us12.list-manage.com/subscribe/post?u=1462626880ade1ac87bd9c93a&amp;id=92a4423d01" method="get" class="subscribe_form relative">
                                 	<div class="input-group d-flex flex-row"  >
@@ -277,9 +491,9 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
         			<div class="col-lg-2">
         				<aside class="f_widget social_widget">
         					<div class="f_title">
-        						<h3>ما را دنبال کنید</h3>
+        						<h3>پاتوق‌های من در اینترنت</h3>
         					</div>
-        					<p>شبکه های اجتماعی</p>
+        					<p>موقعی که باگ‌ها نمی‌ذارن بخوابم</p>
         					<ul class="list" dir="ltr" >
         						<li><a href="#"><i class="fa fa-facebook"></i></a></li>
         						<li><a href="#"><i class="fa fa-twitter"></i></a></li>
@@ -292,6 +506,8 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
         	</div>
         </footer>
         <!--================End Footer Area =================-->
+        
+        
         
         
         
