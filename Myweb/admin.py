@@ -6,15 +6,18 @@ from .models import Profile, Skill, Experience, ContactMessage
 class ProfileAdmin(admin.ModelAdmin):
     list_display = ('full_name', 'job_title', 'phone', 'email')
 
+
 @admin.register(Skill)
 class SkillAdmin(admin.ModelAdmin):
     list_display = ('title', 'percentage', 'order')
     list_editable = ('percentage', 'order')
 
+
 @admin.register(Experience)
 class ExperienceAdmin(admin.ModelAdmin):
     list_display = ('role', 'company', 'date_range', 'order')
     list_editable = ('order',)
+
 
 @admin.register(ContactMessage)
 class ContactMessageAdmin(admin.ModelAdmin):

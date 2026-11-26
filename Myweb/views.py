@@ -1,9 +1,8 @@
-from django.shortcuts import render
-from .models import Profile, Skill, Experience
 from django.shortcuts import render, redirect
 from django.contrib import messages
-from .models import ContactMessage
-#صفحه خانه
+from .models import Profile, Skill, Experience, ContactMessage
+
+
 def home(request):
     profile = Profile.objects.first()
     skills = Skill.objects.all()
@@ -14,9 +13,9 @@ def home(request):
         'skills': skills,
         'experiences': experiences,
     }
-    return render(request, 'myweb/index.html')
+    return render(request, 'myweb/index.html', context)
 
-#صفحه درباره ما
+
 def about(request):
     return render(request, 'myweb/about-us.html')
 
@@ -32,19 +31,14 @@ def contact(request):
         subject = request.POST.get('subject', '').strip()
         message = request.POST.get('message', '').strip()
 
-
         if name and email and message:
             ContactMessage.objects.create(name=name, email=email, subject=subject, message=message)
             messages.success(request, 'پیام شما با موفقیت در دیتابیس ثبت گردید ')
-            return redirect('Myweb:contact')
-        else:
-            messages.error(request, 'لطفا تمامی فیلد های الزامی رو پر کنید')
-            
-    return render(request, 'Myweb/contact.html')
+            return redirect('contact')
+        messages.error(request, 'لطفا تمامی فیلد های الزامی رو پر کنید')
 
+    return render(request, 'myweb/contact.html')
 
 
 def blog(request):
-    return render(request, 'myweb/blog.html')
-
-
+    return redirect('weblog:weblog')

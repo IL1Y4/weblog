@@ -44,7 +44,7 @@
 									<a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" style="margin-left:30px;" >وبلاگ</a>
 									<ul class="dropdown-menu "  >
 										<li class="nav-item"><a class="nav-link txt-alg-hd" href="{% url 'weblog:weblog' %}" >وبلاگ</a></li>
-										<li class="nav-item"><a class="nav-link txt-alg-hd" href="{% url 'weblog:posts' %}">صفحه داخلی</a></li>
+										<li class="nav-item"><a class="nav-link txt-alg-hd" href="{% url 'weblog:weblog' %}">صفحه داخلی</a></li>
 									</ul>
 								</li> 
 								<li class="nav-item"><a class="nav-link" href="{% url 'contact' %}"  >تماس با ما</a></li>
@@ -142,9 +142,9 @@
                                     <div class="blog_post">
                                         <img src="{% static 'img/blog/main-blog/m-blog-1.jpg' %}" alt="">
                                         <div class="blog_details">
-                                            <a href="{% url 'weblog:posts' %}"><h2>روز خود را با قهوه شروع کنید</h2></a>
+                                            <a href="{% url 'weblog:weblog' %}"><h2>روز خود را با قهوه شروع کنید</h2></a>
                                             <p>مصرف هر روز قهوه در صبح می تواند به شدت عملکرد جسمی را بهبود بخشد. کافئین می تواند عملکرد سیستم عصبی را تحریک کند و موجب انتقال سیگنال به سلول های چربی به منظور شکستن چربی بدن و آزاد سازی اسید های چرب سلول های چربی به خون و مصرف آنها در بدن به عنوان سوخت شود.</p>
-                                            <a href="{% url 'weblog:posts' %}" class="white_bg_btn">View More</a>
+                                            <a href="{% url 'weblog:weblog' %}" class="white_bg_btn">View More</a>
                                         </div>
                                     </div>
                                 </div>
@@ -170,9 +170,9 @@
                                     <div class="blog_post">
                                         <img src="{% static 'img/blog/main-blog/m-blog-2.jpg' %}" alt="">
                                         <div class="blog_details">
-                                            <a href="{% url 'weblog:posts' %}"><h2>راه و روش های آرام زندگی کردن</h2></a>
+                                            <a href="{% url 'weblog:weblog' %}"><h2>راه و روش های آرام زندگی کردن</h2></a>
                                             <p>هروقت وسوسه شدید درباره‌ی زندگی دیگران نظر بدهید، قصد و نیت خود را بررسی کنید. قضاوت دیگران باعث ایجاد و اشاعه‌ی انرژی منفی می‌شود.</p>
-                                            <a href="{% url 'weblog:posts' %}" class="white_bg_btn">بیشتر بخوانید</a>
+                                            <a href="{% url 'weblog:weblog' %}" class="white_bg_btn">بیشتر بخوانید</a>
                                         </div>
                                     </div>
                                 </div>
@@ -198,9 +198,9 @@
                                     <div class="blog_post">
                                         <img src="{% static 'img/blog/main-blog/m-blog-1.jpg' %}" alt="">
                                         <div class="blog_details">
-                                            <a href="{% url 'weblog:posts' %}"><h2>زندگی خود را از الان شروع کنید</h2></a>
+                                            <a href="{% url 'weblog:weblog' %}"><h2>زندگی خود را از الان شروع کنید</h2></a>
                                             <p>شاید نخواهید فردی را کاملا از فهرست دوستان‌تان حذف کنید، با این حال می‌توانید انتخاب کنید که آیا می‌خواهید پست‌ها یا منابع اطلاعاتی را که به اشتراک می‌گذارد دنبال کنید یا نه.</p>
-                                            <a href="{% url 'weblog:posts' %}" class="white_bg_btn">بیشتر بخوانید</a>
+                                            <a href="{% url 'weblog:weblog' %}" class="white_bg_btn">بیشتر بخوانید</a>
                                         </div>
                                     </div>
                                 </div>
@@ -226,9 +226,9 @@
                                     <div class="blog_post">
                                         <img src="{% static 'img/blog/main-blog/m-blog-4.jpg' %}" alt="">
                                         <div class="blog_details">
-                                            <a href="{% url 'weblog:posts' %}"><h2>آسمانی زیبا</h2></a>
+                                            <a href="{% url 'weblog:weblog' %}"><h2>آسمانی زیبا</h2></a>
                                             <p>زندگی در این دنیا به اندازه‌ی کافی سخت است و بیش از قدر کفایت نکوهش‌گر دارد. اگر یکی از آنها باشید زندگی سودمندی نخواهید داشت.</p>
-                                            <a href="{% url 'weblog:posts' %}" class="white_bg_btn">بیشتر بخوانید</a>
+                                            <a href="{% url 'weblog:weblog' %}" class="white_bg_btn">بیشتر بخوانید</a>
                                         </div>
                                     </div>
                                 </div>
@@ -254,9 +254,9 @@
                                     <div class="blog_post">
                                         <img src="{% static 'img/blog/main-blog/m-blog-5.jpg' %}" alt="">
                                         <div class="blog_details">
-                                            <a href="{% url 'weblog:posts' %}"><h2>کتاب زندگی</h2></a>
+                                            <a href="{% url 'weblog:weblog' %}"><h2>کتاب زندگی</h2></a>
                                             <p>آگاهانه تصمیم بگیرید یک روز کامل از هیچ‌چیز گلایه نکنید. شاید از آن‌چه فکر می‌کنید دشوارتر باشد اما این آگاهی با شما خواهدماند.</p>
-                                            <a href="{% url 'weblog:posts' %}" class="white_bg_btn">بیشتر بخوانید</a>
+                                            <a href="{% url 'weblog:weblog' %}" class="white_bg_btn">بیشتر بخوانید</a>
                                         </div>
                                     </div>
                                 </div>
