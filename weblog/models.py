@@ -48,3 +48,32 @@ class Comment(models.Model):
     message = models.TextField(verbose_name = 'متن نظر')
     created_at = models.DateTimeField(auto_now_add=True, verbose_name='تاریخ ارسال')
     is_approved = models.BooleanField(default=False, verbose_name = 'ارسال شده؟')
+
+
+    class Meta:
+        verbose_name = 'نظر'
+        verbose_name_plural = 'وبلاگ نظرات'
+        ordering = ['-created_at']
+
+
+
+    def __str__(self):
+        return f"نظر {self.name} روی {self.post.title}"
+
+
+
+
+    def add_comment(request, post_id):
+        if request.method == 'POST':
+            post = get_object_or_404(Post, id=post_id)
+            name = request.POST.get('name', '').strip()
+            email = request.POST.get('email', '').strip()
+            message = request.POST.get('message', '').strip()
+
+
+
+            if name and message:
+                Comment.objects.create(post=post, name=name, email=email, message=message)
+                messages.success(request, 'دیدگاه شما با موفقیت ثبت شد و پس از بررسی منتشر خواهد شد')
+            return redirect('weblog:detail', slug=post.slug)
+                
